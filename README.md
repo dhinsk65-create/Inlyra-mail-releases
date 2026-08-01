@@ -26,9 +26,9 @@ AndroidのファイルアプリまたはブラウザーからAPKを開き、表�
 
 - [一般案内サイト](https://dhinsk65-create.github.io/Inlyra-mail-site/index.html)
 - [プライバシーポリシー](https://dhinsk65-create.github.io/Inlyra-mail-site/privacy.html)
-- [Ko-fiで開発を応援する](https://ko-fi.com/temproll)
+- [Ko-fiでTipを送る](https://ko-fi.com/temproll)
 
-Ko-fiは任意の単発支援です。アプリの利用に支払いは必要ありません。メールパスワード、アプリパスワード、メール本文などの機微な情報をKo-fiのメッセージに送らないでください。
+アプリは無料です。Ko-fiのTipは機能解放や商品の購入ではなく、開発・保守への任意の単発支援です。メールパスワード、アプリパスワード、メール本文などの機微な情報をKo-fiのメッセージに送らないでください。
 
 ## Feedback
 
@@ -36,4 +36,4 @@ Ko-fiは任意の単発支援です。アプリの利用に支払いは必要あ
 
 ## English summary
 
-This is a closed, direct-APK distribution channel. The source code is not included. Inlyra Mail is free to use; Ko-fi support is optional and does not unlock features.
+This is a closed, direct-APK distribution channel. The source code is not included. Inlyra Mail is free to use; a Ko-fi tip is optional one-time support for development and maintenance and does not unlock features or purchase a product.
