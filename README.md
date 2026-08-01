@@ -14,7 +14,7 @@ Download the latest APK from the [Releases](https://github.com/dhinsk65-create/I
 - Gmail / IMAPアカウント合計5件まで
 - Gmailはアプリパスワード方式（OAuthは未対応）
 - APK: `Inlyra-Mail-1.0-closed.apk`
-- SHA-256: `6044A4BF21325E11DC63AE4FC87146D24DF986F97D25D81CD9C59CB41F0FAEF1`
+- SHA-256: `F58969C6B1BF9A3F37D8E452362AAD3B19328ADC5FC31D3FCDA2FB36EB7B37CA`
 
 ## Install and update
 
