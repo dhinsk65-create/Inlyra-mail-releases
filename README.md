@@ -8,11 +8,22 @@ Inlyra Mail is a personal Android email app for Gmail and standard IMAP/SMTP acc
 
 Download the latest APK from the [Releases](https://github.com/dhinsk65-create/Inlyra-mail-releases/releases) page.
 
-### Inlyra Mail 1.0
+### Inlyra Mail 1.1（最新版）
 
 - Android 8.0（API 26）以上
 - Gmail / IMAPアカウント合計5件まで
 - Gmailはアプリパスワード方式（OAuthは未対応）
+- APK: `Inlyra-Mail-1.1-closed.apk`
+- SHA-256: `497A84018C0AB592CB8DB9105B8F93B1D1D4BE501E9792AE08F0110CFECA717`
+
+主な更新内容:
+
+- 受信箱の複数選択で、複数メールをゴミ箱へ移動できない問題を修正
+- ゴミ箱移動の確認ダイアログを安定化し、選択対象を正しく保持
+- About画面のバージョン表示を1.1へ更新
+
+### Inlyra Mail 1.0
+
 - APK: `Inlyra-Mail-1.0-closed.apk`
 - SHA-256: `F58969C6B1BF9A3F37D8E452362AAD3B19328ADC5FC31D3FCDA2FB36EB7B37CA`
 
