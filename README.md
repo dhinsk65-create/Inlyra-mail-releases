@@ -1,31 +1,31 @@
-# Inlyra Mail — closed APK releases
+# Inlyra Mail — signed APK releases
 
 Inlyra Mail is a personal Android email app for Gmail and standard IMAP/SMTP accounts.
 
-このリポジトリは、ソースコードを公開せずに、許可した利用者へ署名済みAPKを配布するためのものです。Google Play一般公開版ではありません。
+このリポジトリは、ソースコードを公開せずに、正式署名済みAPKを配布するためのものです。Google Play版ではありません。
 
 ## Download
 
 Download the latest APK from the [Releases](https://github.com/dhinsk65-create/Inlyra-mail-releases/releases) page.
 
-### Inlyra Mail 1.1（最新版）
+### Inlyra Mail 1.4
 
 - Android 8.0（API 26）以上
 - Gmail / IMAPアカウント合計5件まで
 - Gmailはアプリパスワード方式（OAuthは未対応）
-- APK: `Inlyra-Mail-1.1-closed.apk`
-- SHA-256: `497A84018C0AB592CB8DB9105B8F93B1D1D4BE501E9792AE08F0110CFECA717`
+- APK: `Inlyra-Mail-1.4.apk`
+- SHA-256: `1BC170482C7CC557B408E5F5E01BED19F0BEEE2CE151C48C27909B35E712376E`
 
 主な更新内容:
 
-- 受信箱の複数選択で、複数メールをゴミ箱へ移動できない問題を修正
-- ゴミ箱移動の確認ダイアログを安定化し、選択対象を正しく保持
-- About画面のバージョン表示を1.1へ更新
+- 暗号化した設定バックアップと復元に対応
+- 同期状態、診断ログ、失敗操作の再試行を整備
+- IMAP IDLE、定期同期、フォルダー一覧の復帰・キャッシュ処理を改善
+- 低性能端末向けを含む回帰テストを拡充
 
-### Inlyra Mail 1.0
+### Previous releases
 
-- APK: `Inlyra-Mail-1.0-closed.apk`
-- SHA-256: `F58969C6B1BF9A3F37D8E452362AAD3B19328ADC5FC31D3FCDA2FB36EB7B37CA`
+過去版のAPKと更新履歴は[Releases](https://github.com/dhinsk65-create/Inlyra-mail-releases/releases)で確認できます。
 
 ## Install and update
 
@@ -37,9 +37,6 @@ AndroidのファイルアプリまたはブラウザーからAPKを開き、表�
 
 - [一般案内サイト](https://dhinsk65-create.github.io/Inlyra-mail-site/index.html)
 - [プライバシーポリシー](https://dhinsk65-create.github.io/Inlyra-mail-site/privacy.html)
-- [Ko-fiでTipを送る](https://ko-fi.com/temproll)
-
-アプリは無料です。Ko-fiのTipは機能解放や商品の購入ではなく、開発・保守への任意の単発支援です。メールパスワード、アプリパスワード、メール本文などの機微な情報をKo-fiのメッセージに送らないでください。
 
 ## Feedback
 
@@ -47,4 +44,4 @@ AndroidのファイルアプリまたはブラウザーからAPKを開き、表�
 
 ## English summary
 
-This is a closed, direct-APK distribution channel. The source code is not included. Inlyra Mail is free to use; a Ko-fi tip is optional one-time support for development and maintenance and does not unlock features or purchase a product.
+This is a direct signed-APK distribution channel. The source code is not included. Inlyra Mail is free to use.
