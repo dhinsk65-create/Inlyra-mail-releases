@@ -8,6 +8,38 @@ Inlyra Mail is a personal Android email app for Gmail and standard IMAP/SMTP acc
 
 Download the latest APK from the [Releases](https://github.com/dhinsk65-create/Inlyra-mail-releases/releases) page.
 
+### Inlyra Mail 1.8
+
+- Android 8.0（API 26）以上
+- Gmail / IMAPアカウント合計5件まで
+- Gmailはアプリパスワード方式（OAuthは未対応）
+- APK: `Inlyra-Mail-1.8.apk`
+- SHA-256: `AF26E22720030306FB06B5406A108EAF063881D7A8151F3A65269C4D27E2CE6F`
+
+メールを開いたときの待ち時間と、Gmailの特殊フォルダー・バックグラウンド同期まわりを中心に見直しました。
+
+主な更新内容:
+
+- キャッシュにない本文は、表示できる本文を先に出し、添付ファイルや完全な取得を後段で処理
+- 新着メールとフォルダー本文の先読みを整理し、取得済みの本文を重複して取得しないよう改善
+- GmailのArchive／All Mailが別名で複数表示される場合を整理し、保存済みのフォルダー一覧を先に表示
+- IDLE接続の更新・再接続を見直し、接続中のアカウントへの重複した定期同期や再試行を抑制
+- ロック中のプッシュ受信を設定から選択可能にし、再起動後の待ち受け復帰に対応
+- プッシュ待機通知を通常の新着通知・未読バッジと分離
+- フィルターで選択できるラベルを対象アカウントの範囲に合わせて表示
+- 受信箱を最上部へ戻す操作を直接ジャンプに変更し、メール一覧の再利用を追加
+
+検証:
+
+- Android単体テスト: 308件成功
+- Android Lint: 問題0件
+- 同期・キャッシュ構造チェック: 成功
+- 正式署名APK: APK Signature Scheme v2で検証済み
+- USB実機（Android API 36 / OPG07）でVersion 1.8 / versionCode 22の起動を確認
+- APKとdex metadataを導入し、speed-profile適用を確認
+
+※ロック画面やアプリアイコンの通知表示は、Androidおよび端末側の通知設定の影響を受けます。
+
 ### Inlyra Mail 1.7
 
 - Android 8.0（API 26）以上
