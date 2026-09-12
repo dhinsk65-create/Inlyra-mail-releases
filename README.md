@@ -14,7 +14,7 @@ Download the latest APK from the [Releases](https://github.com/dhinsk65-create/I
 - Gmail / IMAPアカウント合計5件まで
 - Gmailはアプリパスワード方式（OAuthは未対応）
 - APK: `Inlyra-Mail-2.0.apk`
-- SHA-256: `2226657AF366474CC2F40EA28A1DC62B49B0215908A3DB8FE1D8E1418F8D01D5`
+- SHA-256: `85C8E0D75C3D375DDBB33B0C346CF1C1E4DBF427867C198320A2F059CCEA36F3`
 
 同期結果・キャッシュ・通知の整合性を中心に見直しました。アーカイブや各フォルダーの一覧と件数のズレを抑え、既読後にロック画面の新着通知が残り続ける状態を抑制しています。メール詳細画面の上部操作とGmailアプリパスワード案内も整理しました。
 
